@@ -1,0 +1,12 @@
+{
+  "name": "hologram-hand-cube",
+  "version": "1.0.0",
+  "description": "AI hand-controlled hologram cube using Three.js + MediaPipe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

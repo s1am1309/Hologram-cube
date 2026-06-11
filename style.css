@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: radial-gradient(circle, #02040a, black);
+}
+
+video {
+    position: absolute;
+    width: 180px;
+    opacity: 0.2;
+    bottom: 10px;
+    left: 10px;
+    border: 1px solid cyan;
+}
